@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>IssuePilot | Engineering Intake</title>
+  <link rel="stylesheet" href="/web/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">◈ IssuePilot</a><span>Autonomous engineering intake · demo workspace</span><button id="newCase" class="button light">＋ New case</button></header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="side-title">WORKSPACE <span>⌕</span></div>
+      <nav><a class="active">◉ Inbox <b id="caseCount">0</b></a><a>▤ Knowledge base</a><a>◷ Activity log</a></nav>
+      <div class="side-title demo-title">DEMO SCENARIOS</div>
+      <button class="scenario" data-text="The collection dashboard is showing incorrect numbers.">01 <span>Ambiguous bug</span></button>
+      <button class="scenario" data-text="We need AI to improve agent productivity.">02 <span>Product requirement</span></button>
+      <button class="scenario" data-text="The system is not allowing agents to call customers after 7 PM. Please fix this.">03 <span>Policy or bug?</span></button>
+      <button class="scenario" data-text="The AI proposes a bug fix, but the test cases fail.">04 <span>Failed resolution</span></button>
+      <button class="scenario" data-text="Two stakeholders have provided conflicting requirements for the same feature.">05 <span>Conflicting requirements</span></button>
+      <div class="sidebar-note"><strong>Learning mode</strong><p>Every decision in this demo has a visible explanation and an audit record.</p></div>
+    </aside>
+    <section class="content">
+      <div class="page-heading"><div><div class="eyebrow">ENGINEERING OPERATIONS / INTAKE</div><h1>Issue inbox</h1><p>Understand the request before deciding what should happen next.</p></div><span class="live"><i></i> SYSTEM ONLINE</span></div>
+      <div class="columns">
+        <section class="panel inbox"><div class="panel-head"><div><h2>Active cases</h2><small id="inboxSubtitle">Your work queue</small></div><span class="filter">All cases⌄</span></div><div id="caseList" class="case-list"></div><div id="emptyState" class="empty"><div class="empty-icon">✳</div><strong>Your queue is clear</strong><p>Pick a demo scenario or create a case to begin.</p><button id="startDemo" class="button primary">Start with a scenario</button></div></section>
+        <section class="panel detail" id="detail"><div class="detail-empty"><div class="empty-icon">◈</div><h2>Start with a problem</h2><p>IssuePilot gathers context, checks relevant knowledge, and recommends a safe next step.</p><button id="detailNew" class="button primary">＋ Create a case</button></div></section>
+      </div>
+      <div class="footnote">DEMO DATA ONLY <span>·</span> No production systems are connected <span>·</span> Changes always require human approval</div>
+    </section>
+  </main>
+  <div class="modal hidden" id="modal"><div class="modal-card"><button id="closeModal" class="close">×</button><div class="eyebrow">NEW ENGINEERING REQUEST</div><h2>What problem are you seeing?</h2><p>Describe it naturally. You can add context in the conversation.</p><textarea id="requestText" placeholder="Example: The collection dashboard is showing incorrect numbers…"></textarea><div class="modal-actions"><button id="cancelModal" class="button light">Cancel</button><button id="submitCase" class="button primary">Analyze request →</button></div></div></div>
+  <script src="/web/app.js"></script>
+</body></html>
